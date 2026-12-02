@@ -55,6 +55,7 @@
   <ItemGroup>
     <Compile Include="Assets\TaskTwo\Scripts\DragAndDrop.cs" />
     <Compile Include="Assets\TaskOne\Scripts\Explode.cs" />
+    <Compile Include="Assets\TaskThree\Scripts\MovePoint.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
