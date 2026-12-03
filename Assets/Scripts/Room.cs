@@ -1,29 +1,30 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using System.Security.Cryptography;
 
 public class Room : MonoBehaviour
 {
-    [Header("Room stats")]
-    [SerializeField] public int roomNumber;
-
-    [Header("")]
-    [SerializeField] private TextMeshProUGUI _roomText;
-    [SerializeField] private Villager villager;
-
-    void Start()
+    private RoomData _linkedData;
+    public void Setup(RoomData data)
     {
-        _roomText.text = $"комната: {roomNumber.ToString()}";
+        _linkedData = data;  
     }
 
-    public bool HasVillagerPet()
+    private void OnRoomNumberChanged(string value)
     {
-        bool ans = false;
-        if (villager.hasPet)
+        if (int.TryParse(value, out int result))
         {
-            ans = true;
+            _linkedData.roomNumber = result;
         }
-        return ans;
+    }
+
+    private void OnNameChanged(string value)
+    {
+        _linkedData.villagerName = value;
+    }
+
+    private void OnPetChanged(bool value)
+    {
+        _linkedData.hasPet = value;
     }
 }

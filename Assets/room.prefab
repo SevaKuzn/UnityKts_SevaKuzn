@@ -366,6 +366,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Villager
   roomNumber: 0
   _roomText: {fileID: 2878371963795566880}
+  villager: {fileID: 2802988281224236479}
 --- !u!1 &8131640471930045486
 GameObject:
   m_ObjectHideFlags: 0
@@ -456,4 +457,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Villager
   villagerName: "\u0421\u043C\u0438\u0442"
-  hasPet: 0
+  hasPet: 1
